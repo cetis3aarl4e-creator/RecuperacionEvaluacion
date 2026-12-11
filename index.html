@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>recuperacion evaluacion</title>
+
+    <link rel="stylesheet" href="css/calificaciones.css">
+</head>
+<body>
+
+    <main>
+
+        <h1>registro de calificaciones</h1>
+
+        <form id="formulario">
+
+            <label for="nombre">nombre del alumno</label>
+
+            <input type="text" id="nombre" placeholder="escribe el nombre">
+
+            <div class="bloques">
+
+                <div class="bloque">
+
+                    <h3>matematicas</h3>
+
+                    <input type="text" inputmode="numeric" id="m1" placeholder="0 a 100">
+                    <input type="text" inputmode="numeric" id="m2" placeholder="0 a 100">
+                    <input type="text" inputmode="numeric" id="m3" placeholder="0 a 100">
+                    <input type="text" inputmode="numeric" id="m4" placeholder="0 a 100">
+                    <input type="text" inputmode="numeric" id="m5" placeholder="0 a 100">
+
+                </div>
+
+                <div class="bloque">
+
+                    <h3>espanol</h3>
+
+                    <input type="text" inputmode="numeric" id="e1" placeholder="0 a 100">
+                    <input type="text" inputmode="numeric" id="e2" placeholder="0 a 100">
+                    <input type="text" inputmode="numeric" id="e3" placeholder="0 a 100">
+                    <input type="text" inputmode="numeric" id="e4" placeholder="0 a 100">
+                    <input type="text" inputmode="numeric" id="e5" placeholder="0 a 100">
+
+                </div>
+
+                <div class="bloque">
+
+                    <h3>historia</h3>
+
+                    <input type="text" inputmode="numeric" id="h1" placeholder="0 a 100">
+                    <input type="text" inputmode="numeric" id="h2" placeholder="0 a 100">
+                    <input type="text" inputmode="numeric" id="h3" placeholder="0 a 100">
+                    <input type="text" inputmode="numeric" id="h4" placeholder="0 a 100">
+                    <input type="text" inputmode="numeric" id="h5" placeholder="0 a 100">
+
+                </div>
+
+            </div>
+
+            <button type="submit">guardar</button>
+
+        </form>
+
+        <h2>calificaciones registradas</h2>
+
+        <div id="lista"></div>
+
+        <p id="final"></p>
+
+    </main>
+
+    <script src="js/calificaciones.js"></script>
+
+</body>
+</html>
