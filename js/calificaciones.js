@@ -17,12 +17,21 @@ formulario.addEventListener("submit", function (evento) {
 
     const todas = matematicas.concat(espanol).concat(historia);
 
+    const p = promedio(todas);
+
+    let estado = "reprobado";
+
+    if (p >= 70) {
+        estado = "aprobado";
+    }
+
     const alumno = {
         nombre: nombre.value.toLowerCase(),
         matematicas: matematicas,
         espanol: espanol,
         historia: historia,
-        promedio: promedio(todas)
+        promedio: p,
+        estado: estado
     };
 
     alumnos.push(alumno);
@@ -70,6 +79,7 @@ function mostrarAlumnos() {
                 <th>espanol</th>
                 <th>historia</th>
                 <th>promedio</th>
+                <th>estado</th>
             </tr>
     `;
 
@@ -84,6 +94,7 @@ function mostrarAlumnos() {
                 <td>${alumno.espanol.join(", ")}</td>
                 <td>${alumno.historia.join(", ")}</td>
                 <td>${alumno.promedio.toFixed(1)}</td>
+                <td>${alumno.estado}</td>
             </tr>
         `;
     }
